@@ -1,0 +1,59 @@
+selector {
+    property: value;
+}
+
+body{
+    background-color: lightblue;
+    color: black;
+    font-family: Arial;
+}
+
+h1 {
+    color: navy;
+    text-align: center;
+    font-size:35px;
+}
+
+p {
+    font-size: 18px;
+    color: grey;
+    padding: 15px;
+    width: 500px;
+    height: 120px;
+    border: 1px solid black;
+    border-radius: 15px;
+    background-color: lightyellow;
+
+}
+
+h1 {
+    margin: 30px;
+}
+
+.input-box {
+    width: 300px;
+    height: 35px;
+    border: 1px solid grey;
+    border-radius: 8px;
+    display: black;
+    margin: 10px auto;
+}
+
+textarea {
+    width: 300px;
+    height: 100px;
+    border: 1 px solid grey;
+    border-radius: 8px;
+    padding: 10px;
+    font-family: Arial;
+}
+
+button {
+    background color: navy;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 12px 25px;
+}
